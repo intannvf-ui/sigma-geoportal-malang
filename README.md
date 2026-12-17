@@ -253,10 +253,6 @@ Infrastruktur Informasi Geospasial (CM234971)
 Departemen Teknik Geomatika, ITS
 
 
-## File data besar
+## File data besar (Git LFS)
 
-Tiga file berikut lebih dari 50 MB, jadi tidak disimpan di repo. Unduh dari halaman **Releases** repo ini, lalu taruh di `data/data_mentah/`:
-
-- `demnas_malang.tif` (±340 MB)
-- `malang.tif` (±207 MB)
-- `malang.gpkg` (±73 MB)
+Tiga file data mentah berukuran besar (`demnas_malang.tif` ±340 MB, `malang.tif` ±207 MB, `malang.gpkg` ±73 MB) disimpan dengan Git LFS. Pasang Git LFS (`git lfs install`) sebelum clone supaya file aslinya ikut terunduh, bukan hanya penunjuknya.
